@@ -31,7 +31,7 @@ const server = http.createServer((req, res) => {
                 return;
             }
 
-            const file = files.fileupload;
+            const file = files.fileupload[0];
 
             if (!allowedTypes.includes(file.mimetype)) {
 
